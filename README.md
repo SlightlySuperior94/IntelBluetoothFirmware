@@ -28,6 +28,7 @@ This is [lshbluesky's version 2.5.4](https://github.com/lshbluesky/IntelBluetoot
 | | |
 |---|---|
 | Tested on | Dell XPS 15 9550 with an Intel Wi-Fi 6 AX200 (USB `8087:0029`), macOS Tahoe 26.7.4 and 26.7.5: one such panic before the fix, none since (24 to 31 December 2026) |
+| Checked for this fork | it builds with Xcode 16.4 |
 | Not tested | other cards and macOS versions, including the older cards (`IntelBluetoothOpsGen2`), which use the same corrected read function |
 | Not fixed | a controller that stays silent: Bluetooth is then off until the next start |
 
